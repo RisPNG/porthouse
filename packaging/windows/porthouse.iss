@@ -55,7 +55,7 @@ Source: "{#Stage}\porthouse-clientd.exe"; DestDir: "{app}"; Flags: ignoreversion
 Source: "{#Stage}\porthouse-server.exe"; DestDir: "{app}"; Flags: ignoreversion; Components: server
 Source: "{#Stage}\{#UsbipInstaller}"; DestDir: "{tmp}"; Flags: deleteafterinstall; Components: client; Check: NeedsUsbipDriver
 Source: "{#Stage}\LICENSE"; DestDir: "{app}"; Flags: ignoreversion
-Source: "{#Stage}\THIRD-PARTY-LICENSES.md"; DestDir: "{app}"; Flags: ignoreversion
+Source: "{#Stage}\THIRD-PARTY-NOTICES"; DestDir: "{app}"; Flags: ignoreversion
 Source: "{#Stage}\licenses\*"; DestDir: "{app}\licenses"; Flags: ignoreversion
 
 [Icons]

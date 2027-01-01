@@ -1,18 +1,18 @@
-> [!IMPORTANT]  
-> This project is entirely "vibe-coded". Which means maintenance are not guaranteed as it was made only for my own convenience.
-> 
-> You can still submit issues and pull requests, but I won't promise to work on them or review them. If anything, it is better that you fork the project instead.
-> 
-> Although I believe that I provide meaningful research, direction, engineering, and architecture as an experienced developer in guiding it during the development of this project, I am aware that this project is not something exclusive to me. I am confident that anyone, with enough time and determination, can develop a similar or better project that can serve the same purpose. That is not to say I am pointing the blame to the AI if anything do goes wrong in the result of this project as that responsibility still is entirely on me and to each of you that uses it. Please do your own due diligence and thank you for understanding.
+<p align="center"><img src="gui/icons/porthouse.svg" width="96" alt=""></p>
+<h1 align="center">Porthouse</h1>
+<p align="center">Use a USB device connected to another Windows or Linux computer on your network.</p>
 
-# Porthouse
+[Install Porthouse](#install) on both computers. The computer with the USB device shares it, and the other one connects to it. You can return the device to the first computer when you're done.
 
-Porthouse provides a proper client and server system that allows you to easily transmit USB signals/devices over network.
+> [!IMPORTANT]
+> I made Porthouse for my own use and the whole project is "vibe-coded". You're welcome to open issues and pull requests, but I can't promise to work on them or review them. If you need a change, you may want to fork the project.
+>
+> I guided the research, design, and implementation. With enough time, anyone could build something similar or better. I'm responsible for what I've published, and I encourage you to review it before you use it.
 
 ## What can you do with it?
 
 - Use the mouse or keyboard that is plugged into your Linux computer on your Windows PC, and move it back whenever you like.
-- Reach a serial adapter, flash drive, licence dongle, or programmer that is plugged into a computer in another room.
+- Reach a serial adapter, flash drive, license dongle, or programmer that is plugged into a computer in another room.
 - Share a device between a laptop and a desktop without moving cables.
 
 A device moves, it does not get copied. While one computer uses it, the other does not have it. Release it and it goes back on its own, and it also goes back if the computer using it disappears. There is no cloud and no account. Computers talk directly to each other, and everything is encrypted.
@@ -56,10 +56,8 @@ Step by step guides:
 
 ## For developers
 
-How it works inside, how to build it, how it is tested, and how releases are made are in [dev/README.md](dev/README.md). The list of changes is in [CHANGELOG.md](CHANGELOG.md).
+The [development guide](docs/development.md) explains how Porthouse works and how to build, test, and package it. See the [changelog](CHANGELOG.md) for each release.
 
-## Licence
+## License
 
-Porthouse is released under the [0BSD licence](LICENSE), which lets you do anything with it, no strings attached.
-
-The programs also contain or use other people's work under their own licences: Rust libraries, Qt, and on Windows the usbip-win2 driver. They are listed in [THIRD-PARTY-LICENSES.md](THIRD-PARTY-LICENSES.md), and the full texts are installed with Porthouse.
+Porthouse uses the [BSD Zero Clause License](LICENSE). The [third-party notices](THIRD-PARTY-NOTICES) cover the Windows components. The [generated Rust notices](licenses/rust-crates.txt) list the crates included in the programs and their licenses.
